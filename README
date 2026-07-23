@@ -1,0 +1,18 @@
+# Python Automation & Web Scraping Toolkit 🐍
+
+Welcome to my automation lab! I specialize in turning repetitive tasks into one-click solutions.
+
+## 🔧 Services Offered (via Fiverr)
+- **Data Scraping:** Extracting clean data from websites (e.g., Amazon, Google Maps, LinkedIn) into Excel/CSV.
+- **Workflow Automation:** Automating email sending, file renaming, and report generation.
+- **API Integration:** Connecting different apps to save you 10+ hours per week.
+
+## 📂 Project Structure
+- `/scrapers` - Ready-to-use web crawlers
+- `/automation` - Scripts for Excel, PDF, and Outlook automation
+- `/examples` - Sample outputs and use cases
+
+## 🛠 Tech Stack
+`Python` · `Selenium` · `BeautifulSoup` · `Pandas` · `OpenPyXL`
+
+> 💡 *All scripts are customized for client needs. Contact me for a tailor-made solution.*
